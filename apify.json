@@ -1,0 +1,8 @@
+{
+    "name": "laptop-scraper-mongodb",
+    "version": "1.0.0",
+    "buildTag": "latest",
+    "env": {
+        "APIFY_TIMEOUT_SECONDS": "1200"
+    }
+}
